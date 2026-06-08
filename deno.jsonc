@@ -1,4 +1,5 @@
 {
+	"nodeModulesDir": "auto",
 	"compilerOptions": {
 		"strict": true,
 		"exactOptionalPropertyTypes": true,
@@ -18,5 +19,5 @@
 			]
 		}
 	},
-	"workspace": ["./ip"]
+	"workspace": ["./ip", "./matrix-webhook"]
 }
